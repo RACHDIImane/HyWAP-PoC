@@ -112,7 +112,11 @@ Per-parcel **severity GeoPackage**, **delineation** + **study-area boundary** Ge
 
 Open-source Python: `hylite`, `rasterio`, `geopandas`, `rasterstats`, `scikit-image`, `numpy`, `pandas`, `matplotlib`, `folium`, `agribound` (+ `ultralytics`, `torch` CPU). Sentinel-2 via **Microsoft Planetary Computer**.
 
+## Co-registration (incubation phase)
 
+PRISMA products are co-registered onto Sentinel-2 before parcel-level analysis
+(shifts of 60–160 m corrected to a few metres). Tool, method and quality-control
+results: [`coregistration/`](coregistration/).
 
 ## 👥 Team — CRTS, Royal Center for Remote Sensing (Rabat, Morocco)
 
