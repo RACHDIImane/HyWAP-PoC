@@ -1,0 +1,36 @@
+name: hywap-coreg
+# Lightweight environment for PRISMA / Sentinel-2 co-registration only
+# (hywap_coreg.py: check / fetch / coreg / run). Kept small on purpose so that
+# even an old conda (classic solver) resolves it quickly.
+channels:
+  - conda-forge
+  - nodefaults           # never mix with Anaconda 'defaults'
+dependencies:
+  - python=3.12
+  - pip
+
+  # raster / vector I/O
+  - gdal
+  - rasterio
+  - pyproj
+  - h5py
+
+  # science
+  - numpy
+  - pandas
+  - scipy
+  - matplotlib
+
+  # hyperspectral (ENVI header / wavelengths)
+  - spectral
+
+  # Sentinel-2 via Microsoft Planetary Computer
+  - xarray
+  - dask
+  - odc-stac
+  - pystac-client
+  - planetary-computer
+
+  # OPTIONAL - only for `hywap_coreg.py local` (AROSICS); heavy (pulls cartopy):
+  #   conda install -n hywap-coreg -c conda-forge arosics
+  # - arosics
